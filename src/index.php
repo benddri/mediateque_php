@@ -1,22 +1,13 @@
 <?php
-/**
- * ÉTAPE : Page d'accueil protégée (accès réservé aux utilisateurs connectés)
- * --------------------------------------------------------------------------
- * Si la session existe, on affiche le nom de l'utilisateur.
- * Sinon, on le renvoie vers login.php.
- */
-
-// 1. On démarre (ou récupère) la session existante
 session_start();
 
 // 2. PROTECTION DE LA PAGE :
-// Si la clé 'username' n'existe pas dans $_SESSION, l'utilisateur n'est pas connecté !
 if (!isset($_SESSION['username'])) {
     header('Location: login.php'); // On le redirige vers le formulaire de connexion
-    exit;                          // TRÈS IMPORTANT : on arrête l'exécution du script ici
+    exit;                          
 }
 
-// 3. On récupère le nom d'utilisateur stocké dans la session
+
 $username = $_SESSION['username'];
 ?>
 <!DOCTYPE html>
@@ -24,7 +15,7 @@ $username = $_SESSION['username'];
 <head>
     <meta charset="UTF-8">
     <title>Accueil - Espace Membre</title>
-    <!-- CDN Tailwind CSS : évite d'écrire du CSS personnalisé pendant le live coding -->
+
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-gray-100 min-h-screen flex items-center justify-center">

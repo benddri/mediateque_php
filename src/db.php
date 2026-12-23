@@ -8,22 +8,22 @@
 
 // 1. Paramètres de connexion (les mêmes que dans docker-compose.yml)
 // ATTENTION : Avec Docker, l'hôte n'est PAS "localhost", mais le nom du service MySQL ("db") !
-$host     = 'db';
-$dbname   = 'app_db';
-$username = 'app_user';
-$password = 'app_password';
+$host     = 'localhost';
+$dbname   = 'mediatheque';
+$username = 'root';
+$password = '';
 
-// 2. DSN (Data Source Name) : la "phrase d'adresse" qui dit à PDO où se connecter
-// charset=utf8mb4 permet de bien gérer les accents (é, è, à...) et les emojis
 $dsn = "mysql:host=$host;dbname=$dbname;charset=utf8mb4";
 
-// 3. Options recommandées pour PDO
+
 $options = [
     // En cas d'erreur SQL, PDO lance une exception (facile à attraper avec try/catch)
     PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
     // Retourne les résultats sous forme de tableaux associatifs : $user['username']
     PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
 ];
+
+
 
 // 4. Tentative de connexion sécurisée avec try / catch
 try {
