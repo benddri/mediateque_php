@@ -6,8 +6,7 @@
  * C'est la manière moderne et sécurisée de connecter PHP à une base de données.
  */
 
-// 1. Paramètres de connexion (les mêmes que dans docker-compose.yml)
-// ATTENTION : Avec Docker, l'hôte n'est PAS "localhost", mais le nom du service MySQL ("db") !
+// 1. Paramètres de connexion à la base de données avec Laragon
 $host     = 'localhost';
 $dbname   = 'mediatheque';
 $username = 'root';
