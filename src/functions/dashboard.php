@@ -71,3 +71,23 @@ function getDerniersEmprunts($pdo)
 
     return $stmt->fetchAll();
 }
+
+function getAllOuvrages($pdo){
+    $sql = "SELECT * FROM ouvrages";
+
+    $stmt= $pdo->query($sql);
+
+    return $stmt->fetchAll();
+}
+ function RecherchOuvrage($pdo,$serch){
+    $sql = "SELECT * FROM ouvrages
+    WHERE titre LIKE :titre
+    OR auteur LIKE :auteur";
+
+    $stmt=$pdo->prepare($sql);
+    $serch= "%$serch%";
+    $stmt->execute(['titre'=>$serch,'auteur' => $serch]);
+    return $stmt->fetchAll();
+
+
+ }

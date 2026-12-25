@@ -11,3 +11,4 @@ desktop.ini
 # Logs et fichiers temporaires
 *.log
 .env
+/src/db.local.php

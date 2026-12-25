@@ -7,10 +7,7 @@
  */
 
 // 1. Paramètres de connexion à la base de données avec Laragon
-$host     = 'localhost';
-$dbname   = 'mediatheque';
-$username = 'root';
-$password = '';
+require_once __DIR__ . '/db.local.php';
 
 $dsn = "mysql:host=$host;dbname=$dbname;charset=utf8mb4";
 
