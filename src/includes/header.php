@@ -35,6 +35,8 @@ $currentPage = basename($_SERVER['PHP_SELF']);
                     📖 Catalogue
                 </a>
             </li>
+            
+
 
             <!-- Déconnexion -->
             <li class="pt-8">
