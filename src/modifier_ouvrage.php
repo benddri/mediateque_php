@@ -137,6 +137,10 @@ if ($erreur == "") {
                 class="bg-violet-600 text-white px-5 py-2 rounded">
                 Enregistrer les modifications
             </button>
+            <a href="./catalogue.php"
+                class="bg-red-600 text-white px-5 py-2 rounded">
+               Cancel
+        </a>
 
         </form>
     </div>

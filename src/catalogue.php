@@ -34,9 +34,18 @@ if (empty($serch)) {
 
         <main class="flex-1 p-6">
 
-            <h1 class="text-2xl font-bold mb-6">
-                Catalogue des ouvrages
-            </h1>
+            <div class="flex justify-between items-center mb-6">
+
+    <h1 class="text-2xl font-bold">
+        Catalogue des ouvrages
+    </h1>
+
+    <a href="ajouter_ouvrage.php"
+       class="bg-green-600 text-white px-5 py-2 rounded-lg hover:bg-green-700">
+        + Ajouter un ouvrage
+    </a>
+
+</div>
             <form action="" method="GET"
                 class="flex flex-col sm:flex-row gap-3 mb-6 max-w-xl">
 
